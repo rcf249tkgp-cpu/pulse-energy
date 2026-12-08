@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PULSE® — Performance Supplements. Born in the Nordics.</title>
+  <meta name="description" content="Effervescent performance tablets from Finland. Energy, Hydrate, Focus. Drop. Fizz. Perform.">
+  <meta name="theme-color" content="#07090B">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- Announcement -->
+  <div class="bar">
+    <span class="mono">FREE NORDIC SHIPPING OVER €40</span>
+    <span class="bar__sep" aria-hidden="true"></span>
+    <span class="mono">SUBSCRIBE &amp; SAVE 15%</span>
+    <span class="bar__sep hide-sm" aria-hidden="true"></span>
+    <span class="mono hide-sm" id="helsinki-temp">HELSINKI — 02:14 · −11 °C</span>
+  </div>
+
+  <!-- Nav -->
+  <header class="nav" id="nav">
+    <a href="#top" class="logo" aria-label="PULSE home">PULSE<sup>®</sup></a>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="#shop">Shop</a>
+      <a href="#ritual">Ritual</a>
+      <a href="#formula">Formula</a>
+      <a href="#origin">Origin</a>
+    </nav>
+    <button class="cart-btn" id="cart-open" aria-label="Open cart">
+      <span>Cart</span><span class="cart-btn__count mono" id="cart-count">0</span>
+    </button>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top" data-accent="#00B2E3">
+      <canvas class="hero__canvas" id="fizz" aria-hidden="true"></canvas>
+      <div class="hero__grain" aria-hidden="true"></div>
+
+      <div class="hero__inner">
+        <p class="eyebrow mono"><span class="dot"></span>Effervescent performance tablets · Finland</p>
+        <h1 class="hero__title">
+          <span class="line"><span>Drop.</span></span>
+          <span class="line"><span>Fizz.</span></span>
+          <span class="line"><span class="accent-text">Perform.</span></span>
+        </h1>
+        <p class="hero__lede">One tablet. Ice-cold water. Ninety seconds of noise, then clarity. Functional formulas engineered in the polar night, for people who train, study and work hard.</p>
+        <div class="hero__cta">
+          <a href="#shop" class="btn btn--primary">Shop the range <span aria-hidden="true">→</span></a>
+          <a href="#ritual" class="btn btn--ghost">Watch it dissolve</a>
+        </div>
+      </div>
+
+      <aside class="hero__meta mono" aria-label="Live dissolve readout">
+        <div><span class="k">WATER</span><span class="v" id="m-temp">4.0 °C</span></div>
+        <div><span class="k">TABLET</span><span class="v" id="m-mass">100%</span></div>
+        <div><span class="k">ELAPSED</span><span class="v" id="m-time">00.0 s</span></div>
+      </aside>
+
+      <div class="hero__scroll mono" aria-hidden="true"><span></span>SCROLL</div>
+    </section>
+
+    <!-- Ticker -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker__track mono">
+        <span>ZERO SUGAR</span><i>◦</i><span>20 TABLETS / TUBE</span><i>◦</i><span>DEVELOPED IN FINLAND</span><i>◦</i><span>VEGAN</span><i>◦</i><span>INFORMED-SPORT TESTED</span><i>◦</i><span>RECYCLABLE ALUMINIUM TUBE</span><i>◦</i>
+        <span>ZERO SUGAR</span><i>◦</i><span>20 TABLETS / TUBE</span><i>◦</i><span>DEVELOPED IN FINLAND</span><i>◦</i><span>VEGAN</span><i>◦</i><span>INFORMED-SPORT TESTED</span><i>◦</i><span>RECYCLABLE ALUMINIUM TUBE</span><i>◦</i>
+      </div>
+    </div>
+
+    <!-- SHOP -->
+    <section class="section shop" id="shop">
+      <header class="section__head">
+        <p class="index mono">01 — The range</p>
+        <h2>Three tubes.<br><span class="muted">Three states of mind.</span></h2>
+        <p class="section__note">Matte black. One ring of colour. Twenty tablets each. Pick the state you need, drop it, and get on with your day.</p>
+      </header>
+
+      <div class="products" id="products"><!-- rendered by JS --></div>
+    </section>
+
+    <!-- RITUAL -->
+    <section class="section ritual" id="ritual">
+      <header class="section__head">
+        <p class="index mono">02 — The ritual</p>
+        <h2>Ninety seconds<br><span class="muted">between you and ready.</span></h2>
+      </header>
+
+      <ol class="steps">
+        <li class="step reveal">
+          <div class="step__vis step__vis--drop" aria-hidden="true"><span class="tab"></span><span class="surface"></span></div>
+          <p class="step__n mono">01</p>
+          <h3>Drop</h3>
+          <p>One tablet into 250–500 ml of the coldest water you can find. Tap water in Finland runs at 6 °C in January. Aim for that.</p>
+        </li>
+        <li class="step reveal">
+          <div class="step__vis step__vis--fizz" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+          <p class="step__n mono">02</p>
+          <h3>Fizz</h3>
+          <p>Citric acid meets bicarbonate. Carbon dioxide does the mixing for you. No shaker, no clumps, no powder on the counter.</p>
+        </li>
+        <li class="step reveal">
+          <div class="step__vis step__vis--perform" aria-hidden="true"><svg viewBox="0 0 200 60"><path d="M0 30 H60 L72 10 L84 50 L96 18 L106 38 L114 30 H200" /></svg></div>
+          <p class="step__n mono">03</p>
+          <h3>Perform</h3>
+          <p>Drink it while it still bites. Then go: the session, the exam, the deadline, the long cold run home.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- FORMULA -->
+    <section class="section formula" id="formula">
+      <header class="section__head">
+        <p class="index mono">03 — Formula</p>
+        <h2>Nothing decorative.<br><span class="muted">Every milligram has a job.</span></h2>
+      </header>
+
+      <div class="formula__wrap">
+        <div class="formula__tabs" role="tablist" aria-label="Choose formula" id="formula-tabs"></div>
+        <div class="formula__panel">
+          <div class="formula__visual" id="formula-visual" aria-hidden="true"></div>
+          <div class="formula__table">
+            <div class="formula__headline">
+              <p class="mono" id="formula-kicker">PER TABLET</p>
+              <h3 id="formula-title">Energy</h3>
+              <p id="formula-desc"></p>
+            </div>
+            <table>
+              <caption class="sr-only">Active ingredients per tablet</caption>
+              <thead><tr><th scope="col">Active</th><th scope="col">Amount</th><th scope="col">Why</th></tr></thead>
+              <tbody id="formula-rows"></tbody>
+            </table>
+            <p class="fine">Food supplement. Do not exceed one tablet per day. Not a substitute for a varied diet and healthy lifestyle. Energy contains caffeine (80 mg) — not recommended for children or during pregnancy.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ORIGIN -->
+    <section class="origin" id="origin">
+      <div class="origin__bg" aria-hidden="true">
+        <div class="aurora"></div>
+        <div class="horizon"></div>
+      </div>
+      <div class="origin__inner">
+        <p class="index mono">04 — Origin</p>
+        <h2 class="origin__title">Made where<br>the sun leaves<br><span class="accent-text">for 51 days.</span></h2>
+        <div class="origin__grid">
+          <p>PULSE started in a student flat in Oulu, during kaamos — the polar night, when the sun doesn't rise. We were training at 6 a.m. in the dark, studying until midnight, and drinking supplements that tasted like candy and looked like a gaming chair.</p>
+          <p>So we built the opposite. Short ingredient lists. Clinically relevant doses. Packaging you don't hide in a drawer. Developed and tested in Finland, made to be taken seriously by people who take themselves seriously.</p>
+        </div>
+        <dl class="stats">
+          <div><dt class="mono">SAUNA</dt><dd>+80<span>°C</span></dd></div>
+          <div><dt class="mono">ICE HOLE</dt><dd>+1<span>°C</span></dd></div>
+          <div><dt class="mono">POLAR NIGHT</dt><dd>51<span>days</span></dd></div>
+          <div><dt class="mono">SUGAR</dt><dd>0<span>g</span></dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- BUNDLE -->
+    <section class="section bundle" id="bundle">
+      <div class="bundle__card reveal">
+        <div class="bundle__visual" id="bundle-visual" aria-hidden="true"></div>
+        <div class="bundle__copy">
+          <p class="index mono">05 — The system</p>
+          <h2>The Trinity.</h2>
+          <p>Energy for the morning, Hydrate for the session, Focus for the night shift. Sixty tablets. One month of considered output.</p>
+
+          <fieldset class="plan" id="plan">
+            <legend class="sr-only">Purchase option</legend>
+            <label class="plan__opt">
+              <input type="radio" name="plan" value="sub" checked>
+              <span class="plan__body">
+                <span class="plan__top"><span>Subscribe · every 30 days</span><span class="mono"><s>€44.70</s> €37.99</span></span>
+                <span class="plan__sub">Save 15%. Skip, swap or cancel anytime.</span>
+              </span>
+            </label>
+            <label class="plan__opt">
+              <input type="radio" name="plan" value="once">
+              <span class="plan__body">
+                <span class="plan__top"><span>One-time purchase</span><span class="mono">€39.90</span></span>
+                <span class="plan__sub">Bundle price. Free shipping included.</span>
+              </span>
+            </label>
+          </fieldset>
+          <button class="btn btn--primary btn--wide" id="add-bundle">Add The Trinity to cart</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- VOICES -->
+    <section class="section voices">
+      <header class="section__head">
+        <p class="index mono">06 — Field notes</p>
+        <h2>Used in the cold.<br><span class="muted">Reviewed honestly.</span></h2>
+      </header>
+      <div class="quotes">
+        <figure class="quote reveal">
+          <blockquote>“Tastes like actual citrus, not a melted lollipop. One before morning lifts and I stopped needing a second coffee.”</blockquote>
+          <figcaption class="mono"><span style="--c:#E07A1F"></span>Energy · Verified buyer, Tampere</figcaption>
+        </figure>
+        <figure class="quote reveal">
+          <blockquote>“I run through the Finnish winter. Cold air dries you out more than you think. Hydrate is in the bottle every single session.”</blockquote>
+          <figcaption class="mono"><span style="--c:#00B2E3"></span>Hydrate · Verified buyer, Stockholm</figcaption>
+        </figure>
+        <figure class="quote reveal">
+          <blockquote>“Exam season. Focus without the jitters. The tube lives on my desk because frankly it looks good there.”</blockquote>
+          <figcaption class="mono"><span style="--c:#7B4CE0"></span>Focus · Verified buyer, Copenhagen</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section class="section signup">
+      <div class="signup__inner">
+        <h2>Into the cold.</h2>
+        <p>Training notes, new flavours and early drops. One email a month. Never more.</p>
+        <form class="signup__form" id="signup" novalidate>
+          <label for="email" class="sr-only">Email address</label>
+          <input id="email" type="email" placeholder="you@domain.com" autocomplete="email" required>
+          <button class="btn btn--primary" type="submit">Join</button>
+        </form>
+        <p class="signup__msg mono" id="signup-msg" role="status"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__top">
+      <a href="#top" class="logo logo--lg">PULSE<sup>®</sup></a>
+      <p class="footer__tag mono">Performance Supplements<br>Born in the Nordics</p>
+    </div>
+    <div class="footer__cols">
+      <div><p class="mono">SHOP</p><a href="#shop">Energy</a><a href="#shop">Hydrate</a><a href="#shop">Focus</a><a href="#bundle">The Trinity</a></div>
+      <div><p class="mono">BRAND</p><a href="#origin">Origin</a><a href="#formula">Formula</a><a href="#ritual">Ritual</a></div>
+      <div><p class="mono">HELP</p><a href="#">Shipping</a><a href="#">Returns</a><a href="#">Contact</a></div>
+      <div><p class="mono">FOLLOW</p><a href="#">Instagram</a><a href="#">TikTok</a><a href="#">Strava club</a></div>
+    </div>
+    <div class="footer__base mono">
+      <span>© 2026 PULSE Oy · Oulu, Finland</span>
+      <span>Food supplement. Keep out of reach of children.</span>
+    </div>
+  </footer>
+
+  <!-- Cart drawer -->
+  <div class="scrim" id="scrim" hidden></div>
+  <aside class="cart" id="cart" aria-label="Shopping cart" aria-hidden="true">
+    <header class="cart__head">
+      <h2>Cart <span class="mono" id="cart-count-2">0</span></h2>
+      <button class="icon-btn" id="cart-close" aria-label="Close cart">✕</button>
+    </header>
+    <div class="cart__ship">
+      <p class="mono" id="ship-msg">€40.00 to free shipping</p>
+      <div class="cart__bar"><span id="ship-bar"></span></div>
+    </div>
+    <ul class="cart__items" id="cart-items"></ul>
+    <footer class="cart__foot">
+      <div class="cart__row"><span>Subtotal</span><span class="mono" id="cart-subtotal">€0.00</span></div>
+      <button class="btn btn--primary btn--wide" id="checkout">Checkout</button>
+      <p class="fine mono">Taxes included. Ships from Finland in 1–2 days.</p>
+    </footer>
+  </aside>
+
+  <div class="toast mono" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
